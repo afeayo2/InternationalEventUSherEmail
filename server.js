@@ -67,7 +67,7 @@ function buildWelcomeEmailHtml({ name, userId }) {
             Join our WhatsApp Group
           </a>
           <br/>
-          <a href="${flyerLink}"
+         <a href="https://international-event-usher-s-conference.onrender.com/flyer.html"
              style="display:inline-block; background-color:#D4AF37; color:#000; text-decoration:none;
                     padding:12px 24px; border-radius:6px; font-weight:bold; margin-top:8px;">
             Generate Your Flyer
