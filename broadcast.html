@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Send Broadcast Email</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #000;
+            color: #fff;
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+        }
+        .container {
+            background-color: #333;
+            padding: 24px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.5);
+            max-width: 500px;
+            width: 100%;
+        }
+        h1 {
+            color: #D4AF37;
+            margin-bottom: 8px;
+        }
+        p.hint {
+            color: #bbb;
+            font-size: 14px;
+            margin-top: 0;
+        }
+        label {
+            display: block;
+            margin: 14px 0 6px;
+        }
+        input[type="password"], input[type="text"], textarea {
+            width: 100%;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+            font-family: inherit;
+        }
+        textarea {
+            min-height: 180px;
+            resize: vertical;
+        }
+        button {
+            margin-top: 18px;
+            background-color: #D4AF37;
+            color: #000;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+        }
+        button:hover {
+            background-color: #b5893a;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Send Broadcast Email</h1>
+        <p class="hint">Goes out to everyone in the database, 40 at a time. A bad address won't stop the rest.</p>
+        <form action="/admin/broadcast" method="POST">
+            <label for="password">Admin Password:</label>
+            <input type="password" id="password" name="password" required>
+
+            <label for="subject">Subject:</label>
+            <input type="text" id="subject" name="subject" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" placeholder="Type what you want to say..." required></textarea>
+
+            <button type="submit">Send Broadcast</button>
+        </form>
+    </div>
+</body>
+</html>
